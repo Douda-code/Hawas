@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.git/
+.gitignore
+notebooks/
+scripts/
+docs/
+*.md
+.env
+.cursor/
+data/.scrape_cache/

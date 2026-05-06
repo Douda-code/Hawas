@@ -1,0 +1,40 @@
+{
+  "site_types": [
+    {"id":"site_archeologique","fr":"site archéologique","ar":"موقع أثري","keywords_fr":["ruines","vestiges","archéologique","archéologie","fouilles"],"keywords_ar":["آثار","أطلال","أثري","حفريات","موقع أثري"]},
+    {"id":"monument","fr":"monument","ar":"معلم","keywords_fr":["monument","mémorial","statue"],"keywords_ar":["معلم","نصب","تمثال"]},
+    {"id":"mosquee","fr":"mosquée","ar":"مسجد","keywords_fr":["mosquée","minaret","zaouïa","dôme","mihrab"],"keywords_ar":["مسجد","جامع","منارة","زاوية","قبة","محراب"]},
+    {"id":"fort","fr":"fort/forteresse","ar":"حصن","keywords_fr":["fort","forteresse","citadelle","rempart","fortification","château"],"keywords_ar":["حصن","قلعة","سور","تحصين"]},
+    {"id":"medina","fr":"médina/casbah","ar":"مدينة قديمة","keywords_fr":["médina","casbah","kasbah","vieux quartier","ruelle"],"keywords_ar":["مدينة قديمة","قصبة","زنقة","حومة"]},
+    {"id":"ville_historique","fr":"ville historique","ar":"مدينة تاريخية","keywords_fr":["ksar","ksour","ville ancienne","cité"],"keywords_ar":["قصر","قصور","مدينة قديمة"]},
+    {"id":"plage","fr":"plage","ar":"شاطئ","keywords_fr":["plage","baie","crique","bord de mer","corniche","côte","littoral"],"keywords_ar":["شاطئ","خليج","بحر","ساحل","كورنيش"]},
+    {"id":"oasis","fr":"oasis","ar":"واحة","keywords_fr":["oasis","palmeraie","foggara","ksar"],"keywords_ar":["واحة","نخيل","فقارة"]},
+    {"id":"parc_naturel","fr":"parc naturel","ar":"حظيرة وطنية","keywords_fr":["parc","réserve","forêt","lac","nature","randonnée"],"keywords_ar":["حظيرة","محمية","غابة","بحيرة","طبيعة"]},
+    {"id":"montagne","fr":"montagne","ar":"جبل","keywords_fr":["montagne","sommet","massif","altitude"],"keywords_ar":["جبل","قمة","كتلة","ارتفاع"]},
+    {"id":"site_naturel","fr":"site naturel","ar":"موقع طبيعي","keywords_fr":["gorge","canyon","grotte","cascade","falaise","source"],"keywords_ar":["أخدود","كهف","شلال","منحدر","ينبوع","منبع"]},
+    {"id":"musee","fr":"musée","ar":"متحف","keywords_fr":["musée","galerie","exposition","collection"],"keywords_ar":["متحف","معرض","مجموعة"]},
+    {"id":"jardin","fr":"jardin","ar":"حديقة","keywords_fr":["jardin","botanique","parc urbain"],"keywords_ar":["حديقة","بستان"]},
+    {"id":"thermal","fr":"station thermale","ar":"حمام معدني","keywords_fr":["thermes","thermal","hammam","source chaude"],"keywords_ar":["حمام","معدني","عين حارة"]}
+  ],
+  "periods": [
+    {"id":"prehistorique","fr":"préhistorique","ar":"ما قبل التاريخ","keywords_fr":["préhistoire","néolithique","rupestre","peintures","gravures"],"keywords_ar":["قبل التاريخ","نقوش صخرية","رسومات"]},
+    {"id":"numide","fr":"numide","ar":"نوميدي","keywords_fr":["numide","numidie","berbère antique","massinissa","jugurtha"],"keywords_ar":["نوميدي","نوميديا","ماسينيسا","يوغرطة"]},
+    {"id":"phenicien","fr":"phénicien/punique","ar":"فينيقي","keywords_fr":["phénicien","punique","carthaginois","comptoir"],"keywords_ar":["فينيقي","بونيقي","قرطاجي"]},
+    {"id":"romain","fr":"romain","ar":"روماني","keywords_fr":["romain","romaine","antique","gallo-romain","époque romaine","Empire romain"],"keywords_ar":["روماني","رومانية","العهد الروماني","الحقبة الرومانية","الحضارة الرومانية"],"keywords_darija":["تاع الرومان","وقت الرومان","temps des Romains","wa9t roman","3ahd romani"]},
+    {"id":"byzantin","fr":"byzantin","ar":"بيزنطي","keywords_fr":["byzantin","chrétien","basilique","paléochrétien","époque byzantine"],"keywords_ar":["بيزنطي","مسيحي","بازيليك","العهد البيزنطي","الحقبة البيزنطية","الإمبراطورية البيزنطية"]},
+    {"id":"medieval","fr":"médiéval","ar":"قروسطي","keywords_fr":["médiéval","hammadide","ziride","ibadite","almohade","almoravide","zianide","mérinide"],"keywords_ar":["حمادي","زيري","إباضي","موحدي","مرابطي","زياني","مريني","وسيط"]},
+    {"id":"ottoman","fr":"ottoman","ar":"عثماني","keywords_fr":["ottoman","Ottoman","Empire ottoman","époque ottomane","période ottomane","ère ottomane","régence ottomane","Alger ottomane","Régence d'Alger","historique ottoman","Turc ottoman"],"keywords_ar":["عثماني","عثمانية","العهد العثماني","العصور العثمانية","الدولة العثمانية","الإمبراطورية العثمانية","حكم عثماني","فترة عثمانية","العثمانيون","الجزائر العثمانية"],"keywords_darija":["عهد عثماني","العهد العثماني","3ahd othmani","ahd othmani","dawla othmaniya","dawla 3othmania","وقت عثماني","wa9t othmani","تاع العثمانيين"]},
+    {"id":"colonial","fr":"colonial","ar":"استعماري","keywords_fr":["colonial","français","XIXe","1830"],"keywords_ar":["استعماري","فرنسي","1830"],"keywords_darija":["تاع فرنسا","وقت فرنسا","temps des Français","wa9t lfransa"]},
+    {"id":"contemporain","fr":"contemporain","ar":"معاصر","keywords_fr":["moderne","contemporain","indépendance","XXe"],"keywords_ar":["حديث","معاصر","استقلال"]}
+  ],
+  "sentiment_words": {
+    "positive_fr": ["magnifique","superbe","beau","belle","sublime","exceptionnel","impressionnant","incroyable","à voir","incontournable","recommandé","merveilleux","splendide","remarquable","époustouflant","fantastique","parfait","agréable","charmant","paisible","accueillant"],
+    "positive_ar": ["رائع","رائعة","جميل","جميلة","مذهل","مذهلة","خلاب","خلابة","استثنائي","استثنائية","مدهش","مدهشة","مبهر","مبهرة","ستاهل","يستاهل","بزاف زوين","هايل","هايلة","ممتاز","ممتازة","عظيم","عظيمة","فخم","ساحر","ساحرة","منظر خلاب","ماشاء الله","تحفة","خطير"],
+    "negative_fr": ["décevant","déçu","mauvais","sale","cher","dangereux","abandonné","délabré","nul","éviter","dommage","triste","négligé","fermé","inaccessible"],
+    "negative_ar": ["سيء","مخيب","قبيح","وسخ","غالي","خطير","مهمل","خايب","ما يستاهلش","محبطة","ماشي مليح","خاوي"]
+  },
+  "descriptors": {
+    "fr": ["mosaïque","colonne","minaret","dôme","voûte","coupole","fresque","sculpture","fontaine","rempart","palais","terrasse","patio","portique","chapiteau","stèle","nécropole","aqueduc","citerne","forum","thermes","amphithéâtre","arc de triomphe","forêt","dune","désert","Sahara","sahara","oued","falaise","grotte","cascade","lac","plaine","plateau","vallée","gorge","canyon","arche","bas-relief","inscription","mausolée","obélisque","vestibule","crypte","cloître","beffroi","parvis","esplanade","belvédère"],
+    "ar": ["فسيفساء","عمود","منارة","قبة","قوس","لوحة","نافورة","سور","قصر","شرفة","رواق","تاج","مسلة","مقبرة","قناة","صهريج","حمامات","مدرج","منتدى","غابة","كثبان","صحراء","الصحراء","رمال","عرق","وادي","منحدر","كهف","شلال","بحيرة","سهل","هضبة","نقوش","زخارف","بوابة","ضريح","محراب","صومعة","ساحة","منبر","بلاط","سقف"],
+    "darija": ["بلاصة","ديكور","تزويق","حيوط","صوالح","حومة","درج","بيبان","سقيفة","صحن","بير","جنان","sahra","Sahra","sahara","Sahara","serra7","s7ra","serrah","الرمال","دوار الرمال"]
+  }
+}

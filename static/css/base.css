@@ -1,0 +1,97 @@
+/* Reset, typography, layered background */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--bg-page);
+  color: var(--text);
+  line-height: 1.6;
+  min-height: 100vh;
+  position: relative;
+}
+
+body.sidebar-drawer-active {
+  overflow: hidden;
+}
+
+@media (min-width: 769px) {
+  body.sidebar-drawer-active {
+    overflow: auto;
+  }
+}
+
+/* Layered atmosphere: gradients + soft blobs + noise */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -2;
+  background:
+    radial-gradient(ellipse 120% 80% at 100% 0%, rgba(255, 200, 168, 0.35) 0%, transparent 55%),
+    radial-gradient(ellipse 90% 70% at 0% 100%, rgba(42, 143, 157, 0.18) 0%, transparent 50%),
+    radial-gradient(ellipse 60% 50% at 70% 60%, rgba(255, 235, 200, 0.4) 0%, transparent 45%),
+    linear-gradient(165deg, #faf8f5 0%, #f0ebe3 45%, #e8f4f5 100%);
+  pointer-events: none;
+}
+
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  opacity: 0.04;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body::before {
+    background: linear-gradient(180deg, #faf8f5 0%, #eef6f7 100%);
+  }
+}
+
+a {
+  color: var(--sea);
+  text-decoration: none;
+}
+a:hover {
+  color: var(--primary);
+  text-decoration: underline;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+label.file-label:focus-within {
+  outline: none;
+  box-shadow: var(--focus-ring);
+  border-radius: var(--radius-sm);
+}
+
+h1,
+h2,
+h3,
+.hero-title {
+  font-family: var(--font-display);
+  font-weight: 600;
+  color: var(--ink);
+  letter-spacing: -0.02em;
+}

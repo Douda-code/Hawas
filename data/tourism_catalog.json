@@ -1,0 +1,769 @@
+[
+  {
+    "id": "timgad",
+    "name_fr": "Timgad",
+    "name_ar": "تيمقاد",
+    "aliases": [
+      "Thamugadi",
+      "تيمڤاد"
+    ],
+    "wilaya_code": "05",
+    "type": "site_archeologique",
+    "period": "romain",
+    "description_fr": "Cité romaine fondée par l'empereur Trajan en 100 apr. J.-C., inscrite au patrimoine mondial de l'UNESCO. Remarquable par son plan orthogonal, son arc de triomphe et son théâtre.",
+    "description_ar": "مدينة رومانية أسسها الإمبراطور تراجان سنة 100 م، مصنفة ضمن التراث العالمي لليونسكو. تتميز بتخطيطها المتعامد وقوس النصر والمسرح.",
+    "lat": 35.485,
+    "lon": 6.468,
+    "wikidata_id": "Q459629",
+    "unesco": true
+  },
+  {
+    "id": "djemila",
+    "name_fr": "Djémila",
+    "name_ar": "جميلة",
+    "aliases": [
+      "Cuicul",
+      "كويكول"
+    ],
+    "wilaya_code": "19",
+    "type": "site_archeologique",
+    "period": "romain",
+    "description_fr": "Site archéologique romain remarquablement conservé, inscrit au patrimoine mondial de l'UNESCO. Célèbre pour ses mosaïques, son forum et ses temples.",
+    "description_ar": "موقع أثري روماني محفوظ بشكل رائع، مصنف ضمن التراث العالمي لليونسكو. يشتهر بفسيفسائه ومنتداه ومعابده.",
+    "lat": 36.319,
+    "lon": 5.736,
+    "wikidata_id": "Q457362",
+    "unesco": true
+  },
+  {
+    "id": "tipaza",
+    "name_fr": "Tipaza",
+    "name_ar": "تيبازة",
+    "aliases": [
+      "Tipasa"
+    ],
+    "wilaya_code": "42",
+    "type": "site_archeologique",
+    "period": "romain",
+    "description_fr": "Ancien comptoir punique devenu colonie romaine, avec des vestiges phéniciens, romains, paléochrétiens et byzantins en bord de mer. Site UNESCO.",
+    "description_ar": "مركز تجاري بونيقي قديم أصبح مستعمرة رومانية، يضم آثاراً فينيقية ورومانية ومسيحية مبكرة وبيزنطية على شاطئ البحر. موقع يونسكو.",
+    "lat": 36.591,
+    "lon": 2.449,
+    "wikidata_id": "Q3529269",
+    "unesco": true
+  },
+  {
+    "id": "casbah_alger",
+    "name_fr": "Casbah",
+    "name_ar": "قصبة",
+    "aliases": [
+      "القصبة"
+    ],
+    "wilaya_code": "16",
+    "type": "medina",
+    "period": "ottoman",
+    "description_fr": "Casbah d'Alger — citadelle historique et quartier ancien, inscrit au patrimoine mondial de l'UNESCO. Labyrinthe de ruelles, mosquées et palais ottomans.",
+    "description_ar": "قصبة الجزائر — قلعة تاريخية وحي قديم بالعاصمة، مصنف ضمن التراث العالمي لليونسكو. متاهة من الأزقة والمساجد والقصور العثمانية.",
+    "lat": 36.785,
+    "lon": 3.061,
+    "wikidata_id": "Q662102",
+    "unesco": true
+  },
+  {
+    "id": "plage_zeralda",
+    "name_fr": "Zéralda",
+    "name_ar": "زرالدة",
+    "aliases": [
+      "Zeralda"
+    ],
+    "wilaya_code": "16",
+    "type": "plage",
+    "period": "contemporain",
+    "description_fr": "Station balnéaire et plages (dont la plage de Zéralda) près d'Alger, fréquentée en été pour le sable et la mer Méditerranée.",
+    "description_ar": "منتجع شاطئي وشواطئ قرب الجزائر العاصمة.",
+    "lat": 36.717,
+    "lon": 2.85,
+    "wikidata_id": "Q2215424",
+    "unesco": false
+  },
+  {
+    "id": "tassili_najjer",
+    "name_fr": "Tassili n'Ajjer",
+    "name_ar": "طاسيلي ناجر",
+    "aliases": [
+      "Tassili",
+      "تاسيلي"
+    ],
+    "wilaya_code": "33",
+    "type": "parc_naturel",
+    "period": "prehistorique",
+    "description_fr": "Plateau de grès au Sahara, célèbre pour ses peintures rupestres préhistoriques (plus de 15 000), ses formations rocheuses et ses paysages lunaires. UNESCO.",
+    "description_ar": "هضبة من الحجر الرملي بالصحراء، تشتهر برسوماتها الصخرية ما قبل التاريخ (أكثر من 15000)، وتشكيلاتها الصخرية ومناظرها القمرية. يونسكو.",
+    "lat": 25.667,
+    "lon": 9.0,
+    "wikidata_id": "Q190048",
+    "unesco": true
+  },
+  {
+    "id": "mzab",
+    "name_fr": "Vallée du M'Zab",
+    "name_ar": "وادي مزاب",
+    "aliases": [
+      "M'Zab",
+      "مزاب",
+      "Ghardaia",
+      "Ghardaïa"
+    ],
+    "wilaya_code": "47",
+    "type": "ville_historique",
+    "period": "medieval",
+    "description_fr": "Ensemble de cinq ksour (villes fortifiées) ibadites du Xe siècle dans la vallée du M'Zab. Architecture unique adaptée au désert. UNESCO.",
+    "description_ar": "مجموعة من خمسة قصور إباضية من القرن العاشر في وادي مزاب. هندسة معمارية فريدة متكيفة مع الصحراء. يونسكو.",
+    "lat": 32.49,
+    "lon": 3.672,
+    "wikidata_id": "Q724484",
+    "unesco": true
+  },
+  {
+    "id": "qalaa_beni_hammad",
+    "name_fr": "Qal'a des Beni Hammad",
+    "name_ar": "قلعة بني حماد",
+    "aliases": [
+      "Beni Hammad",
+      "بني حماد",
+      "Kalâa"
+    ],
+    "wilaya_code": "28",
+    "type": "site_archeologique",
+    "period": "medieval",
+    "description_fr": "Ruines de l'ancienne capitale de la dynastie hammadide (1007). Première capitale du royaume hammadide, inscrite au patrimoine mondial de l'UNESCO.",
+    "description_ar": "أطلال العاصمة القديمة للسلالة الحمادية (1007). أول عاصمة للمملكة الحمادية، مصنفة ضمن التراث العالمي لليونسكو.",
+    "lat": 35.818,
+    "lon": 4.787,
+    "wikidata_id": "Q500367",
+    "unesco": true
+  },
+  {
+    "id": "hoggar",
+    "name_fr": "Hoggar",
+    "name_ar": "الهقار",
+    "aliases": [
+      "Ahaggar",
+      "Assekrem",
+      "أسكرام",
+      "الأهقار"
+    ],
+    "wilaya_code": "11",
+    "type": "montagne",
+    "period": "prehistorique",
+    "description_fr": "Massif volcanique au cœur du Sahara culminant à 2 918 m (mont Tahat). L'ermitage d'Assekrem offre un panorama spectaculaire au lever du soleil.",
+    "description_ar": "كتلة بركانية في قلب الصحراء تبلغ قمتها 2918 م (جبل تاهات). صومعة أسكرام توفر بانوراما مذهلة عند شروق الشمس.",
+    "lat": 23.283,
+    "lon": 5.533,
+    "wikidata_id": "Q26399",
+    "unesco": false
+  },
+  {
+    "id": "constantine_ponts",
+    "name_fr": "Ponts de Constantine",
+    "name_ar": "جسور قسنطينة",
+    "aliases": [
+      "Constantine",
+      "Cirta",
+      "مدينة الجسور"
+    ],
+    "wilaya_code": "25",
+    "type": "monument",
+    "period": "colonial",
+    "description_fr": "Ville des ponts suspendus, bâtie sur un rocher surplombant les gorges du Rhumel. Le pont suspendu de Sidi M'Cid (175 m) est emblématique.",
+    "description_ar": "مدينة الجسور المعلقة، مبنية على صخرة تطل على أخدود الرمال. جسر سيدي مسيد المعلق (175 م) رمز المدينة.",
+    "lat": 36.365,
+    "lon": 6.615,
+    "wikidata_id": "Q12205505",
+    "unesco": false
+  },
+  {
+    "id": "tlemcen_mansourah",
+    "name_fr": "Mansourah de Tlemcen",
+    "name_ar": "المنصورة تلمسان",
+    "aliases": [
+      "Mansourah",
+      "المنصورة"
+    ],
+    "wilaya_code": "13",
+    "type": "site_archeologique",
+    "period": "medieval",
+    "description_fr": "Vestiges de la cité royale mérinide (XIIIe siècle) avec son imposant minaret de 38 mètres et son enceinte fortifiée.",
+    "description_ar": "بقايا المدينة الملكية المرينية (القرن 13) بمنارتها الضخمة البالغ ارتفاعها 38 متراً وسورها المحصن.",
+    "lat": 34.87,
+    "lon": -1.34,
+    "wikidata_id": "Q12242783",
+    "unesco": false
+  },
+  {
+    "id": "grande_mosquee_tlemcen",
+    "name_fr": "Grande Mosquée de Tlemcen",
+    "name_ar": "الجامع الكبير بتلمسان",
+    "aliases": [
+      "Jamaa El Kebir Tlemcen"
+    ],
+    "wilaya_code": "13",
+    "type": "mosquee",
+    "period": "medieval",
+    "description_fr": "L'une des plus anciennes mosquées d'Algérie, fondée par les Almoravides en 1136. Chef-d'œuvre de l'art hispano-mauresque.",
+    "description_ar": "من أقدم مساجد الجزائر، أسسها المرابطون سنة 1136. تحفة من الفن الأندلسي المغربي.",
+    "lat": 34.882,
+    "lon": -1.318,
+    "wikidata_id": "Q2989371",
+    "unesco": false
+  },
+  {
+    "id": "basilique_annaba",
+    "name_fr": "Basilique Saint-Augustin d'Annaba",
+    "name_ar": "بازيليك القديس أوغسطين بعنابة",
+    "aliases": [
+      "Basilique Annaba",
+      "Saint-Augustin",
+      "Hippone"
+    ],
+    "wilaya_code": "23",
+    "type": "monument",
+    "period": "colonial",
+    "description_fr": "Basilique néo-romano-byzantine construite en 1900 sur la colline surplombant les ruines d'Hippone, cité de Saint Augustin.",
+    "description_ar": "بازيليك رومانية بيزنطية جديدة بنيت سنة 1900 على التلة المطلة على أطلال هيبون، مدينة القديس أوغسطين.",
+    "lat": 36.913,
+    "lon": 7.757,
+    "wikidata_id": "Q1015167",
+    "unesco": false
+  },
+  {
+    "id": "hippone",
+    "name_fr": "Ruines d'Hippone",
+    "name_ar": "آثار هيبون",
+    "aliases": [
+      "Hippo Regius",
+      "هيبو ريجيوس"
+    ],
+    "wilaya_code": "23",
+    "type": "site_archeologique",
+    "period": "romain",
+    "description_fr": "Ancienne cité romaine d'Hippo Regius, siège épiscopal de Saint Augustin. Vestiges de thermes, forum et basiliques.",
+    "description_ar": "مدينة رومانية قديمة هيبو ريجيوس، مقر أسقفية القديس أوغسطين. بقايا حمامات ومنتدى وبازيليكات.",
+    "lat": 36.907,
+    "lon": 7.753,
+    "wikidata_id": "Q858024",
+    "unesco": false
+  },
+  {
+    "id": "santa_cruz_oran",
+    "name_fr": "Fort Santa Cruz d'Oran",
+    "name_ar": "حصن سانتا كروز وهران",
+    "aliases": [
+      "Santa Cruz",
+      "سانتا كروز"
+    ],
+    "wilaya_code": "31",
+    "type": "fort",
+    "period": "ottoman",
+    "description_fr": "Forteresse espagnole du XVIe siècle surplombant la ville d'Oran, offrant une vue panoramique sur la baie et la ville.",
+    "description_ar": "قلعة إسبانية من القرن السادس عشر تطل على مدينة وهران، توفر إطلالة بانورامية على الخليج والمدينة.",
+    "lat": 35.708,
+    "lon": -0.653,
+    "wikidata_id": "Q524667",
+    "unesco": false
+  },
+  {
+    "id": "ketchaoua",
+    "name_fr": "Mosquée Ketchaoua",
+    "name_ar": "مسجد كتشاوة",
+    "aliases": [
+      "Ketchaoua",
+      "كتشاوة"
+    ],
+    "wilaya_code": "16",
+    "type": "mosquee",
+    "period": "ottoman",
+    "description_fr": "Mosquée emblématique de la Casbah d'Alger, construite au XVIIe siècle sous les Ottomans, restaurée grâce à la coopération algéro-turque.",
+    "description_ar": "مسجد رمزي في قصبة الجزائر، بني في القرن السابع عشر في العهد العثماني، رُمم بفضل التعاون الجزائري التركي.",
+    "lat": 36.787,
+    "lon": 3.061,
+    "wikidata_id": "Q2471799",
+    "unesco": false
+  },
+  {
+    "id": "jardin_essai",
+    "name_fr": "Jardin d'Essai du Hamma",
+    "name_ar": "حديقة التجارب الحامة",
+    "aliases": [
+      "Jardin d'Essai",
+      "الحامة"
+    ],
+    "wilaya_code": "16",
+    "type": "jardin",
+    "period": "colonial",
+    "description_fr": "L'un des jardins botaniques les plus importants au monde, créé en 1832. Plus de 3 000 espèces de plantes sur 32 hectares.",
+    "description_ar": "من أهم الحدائق النباتية في العالم، أنشئت سنة 1832. أكثر من 3000 نوع من النباتات على مساحة 32 هكتاراً.",
+    "lat": 36.747,
+    "lon": 3.075,
+    "wikidata_id": "Q608638",
+    "unesco": false
+  },
+  {
+    "id": "maqam_echahid",
+    "name_fr": "Maqam Echahid",
+    "name_ar": "مقام الشهيد",
+    "aliases": [
+      "Monument des Martyrs",
+      "Riadh El Feth"
+    ],
+    "wilaya_code": "16",
+    "type": "monument",
+    "period": "contemporain",
+    "description_fr": "Monument commémoratif inauguré en 1982, dédié aux martyrs de la guerre d'indépendance. Structure en béton de 92 mètres de haut.",
+    "description_ar": "نصب تذكاري افتتح سنة 1982، مخصص لشهداء حرب الاستقلال. هيكل خرساني بارتفاع 92 متراً.",
+    "lat": 36.74,
+    "lon": 3.07,
+    "wikidata_id": "Q3056085",
+    "unesco": false
+  },
+  {
+    "id": "cherchell",
+    "name_fr": "Cherchell",
+    "name_ar": "شرشال",
+    "aliases": [
+      "Caesarea",
+      "قيصرية"
+    ],
+    "wilaya_code": "42",
+    "type": "site_archeologique",
+    "period": "romain",
+    "description_fr": "Ancienne capitale de la Maurétanie césarienne. Musée archéologique riche en mosaïques et sculptures romaines.",
+    "description_ar": "عاصمة موريطانيا القيصرية القديمة. متحف أثري غني بالفسيفساء والمنحوتات الرومانية.",
+    "lat": 36.611,
+    "lon": 2.194,
+    "wikidata_id": "Q1617666",
+    "unesco": false
+  },
+  {
+    "id": "ghoufi",
+    "name_fr": "Balcons de Ghoufi",
+    "name_ar": "بلكونات غوفي",
+    "aliases": [
+      "Ghoufi"
+    ],
+    "wilaya_code": "05",
+    "type": "site_naturel",
+    "period": "prehistorique",
+    "description_fr": "Habitations troglodytiques creusées dans les falaises des gorges de l'Oued Abiod, dans les Aurès. Paysages spectaculaires.",
+    "description_ar": "مساكن محفورة في منحدرات أخدود وادي العبيوض بالأوراس. مناظر طبيعية خلابة.",
+    "lat": 35.098,
+    "lon": 6.082,
+    "wikidata_id": "Q960102",
+    "unesco": false
+  },
+  {
+    "id": "bejaia_cap_carbon",
+    "name_fr": "Cap Carbon de Béjaïa",
+    "name_ar": "رأس كربون بجاية",
+    "aliases": [
+      "Cap Carbon",
+      "Yemma Gouraya"
+    ],
+    "wilaya_code": "06",
+    "type": "site_naturel",
+    "period": "contemporain",
+    "description_fr": "L'un des plus hauts phares de la Méditerranée (220 m). Vue imprenable sur la baie de Béjaïa et le parc national de Gouraya.",
+    "description_ar": "من أعلى المنارات في البحر الأبيض المتوسط (220 م). إطلالة رائعة على خليج بجاية ومحمية قورايا.",
+    "lat": 36.766,
+    "lon": 5.087,
+    "wikidata_id": "Q23818419",
+    "unesco": false
+  },
+  {
+    "id": "timimoun",
+    "name_fr": "Timimoun",
+    "name_ar": "تيميمون",
+    "aliases": [
+      "Oasis rouge"
+    ],
+    "wilaya_code": "54",
+    "type": "oasis",
+    "period": "medieval",
+    "description_fr": "L'oasis rouge du Gourara, célèbre pour son architecture en terre rouge (toub), ses foggaras et son festival du S'boue.",
+    "description_ar": "واحة الڤورارة الحمراء، تشتهر بعمارتها من الطوب الأحمر والفقارات ومهرجان السبوع.",
+    "lat": 29.263,
+    "lon": 0.23,
+    "wikidata_id": "Q1021173",
+    "unesco": false
+  },
+  {
+    "id": "djanet",
+    "name_fr": "Djanet",
+    "name_ar": "جانت",
+    "aliases": [
+      "Tadrart Rouge"
+    ],
+    "wilaya_code": "56",
+    "type": "oasis",
+    "period": "prehistorique",
+    "description_fr": "Oasis saharienne porte d'entrée du Tassili n'Ajjer. Point de départ des expéditions vers les peintures rupestres et les paysages désertiques.",
+    "description_ar": "واحة صحراوية بوابة طاسيلي ناجر. نقطة انطلاق الرحلات نحو الرسومات الصخرية والمناظر الصحراوية.",
+    "lat": 24.555,
+    "lon": 9.485,
+    "wikidata_id": "Q1014380",
+    "unesco": false
+  },
+  {
+    "id": "el_kala",
+    "name_fr": "Parc National d'El Kala",
+    "name_ar": "الحظيرة الوطنية للقالة",
+    "aliases": [
+      "El Kala",
+      "القالة"
+    ],
+    "wilaya_code": "36",
+    "type": "parc_naturel",
+    "period": "contemporain",
+    "description_fr": "Parc national abritant des lacs, marais et forêts. Réserve de biosphère UNESCO avec une biodiversité exceptionnelle.",
+    "description_ar": "حظيرة وطنية تأوي بحيرات ومستنقعات وغابات. محمية المحيط الحيوي لليونسكو بتنوع بيولوجي استثنائي.",
+    "lat": 36.889,
+    "lon": 8.443,
+    "wikidata_id": "Q650992",
+    "unesco": false
+  },
+  {
+    "id": "grande_poste_alger",
+    "name_fr": "Grande Poste d'Alger",
+    "name_ar": "البريد المركزي الجزائر",
+    "aliases": [
+      "Grande Poste"
+    ],
+    "wilaya_code": "16",
+    "type": "monument",
+    "period": "colonial",
+    "description_fr": "Bâtiment néo-mauresque emblématique du centre d'Alger, construit en 1910. Symbole de l'architecture coloniale à décoration orientale.",
+    "description_ar": "مبنى إسلامي جديد رمزي في وسط الجزائر العاصمة، بني سنة 1910. رمز العمارة الاستعمارية بزخرفة شرقية.",
+    "lat": 36.774,
+    "lon": 3.059,
+    "wikidata_id": "Q3115007",
+    "unesco": false
+  },
+  {
+    "id": "djurdjura",
+    "name_fr": "Parc National du Djurdjura",
+    "name_ar": "الحظيرة الوطنية جرجرة",
+    "aliases": [
+      "Djurdjura",
+      "جرجرة",
+      "Tikjda"
+    ],
+    "wilaya_code": "15",
+    "type": "parc_naturel",
+    "period": "contemporain",
+    "description_fr": "Chaîne montagneuse de 50 km en Kabylie, culminant à 2 308 m (Lalla-Khedidja). Ski, randonnée et grottes.",
+    "description_ar": "سلسلة جبلية بطول 50 كم في منطقة القبائل، بقمة 2308 م (لالة خديجة). تزلج، مشي وكهوف.",
+    "lat": 36.464,
+    "lon": 4.102,
+    "wikidata_id": "Q2580089",
+    "unesco": false
+  },
+  {
+    "id": "ksar_el_boukhari",
+    "name_fr": "Médéa - Ksar El Boukhari",
+    "name_ar": "قصر البخاري المدية",
+    "aliases": [
+      "Ksar El Boukhari"
+    ],
+    "wilaya_code": "26",
+    "type": "ville_historique",
+    "period": "ottoman",
+    "description_fr": "Ville historique avec un ancien ksar ottoman, porte du Tell vers les Hauts Plateaux.",
+    "description_ar": "مدينة تاريخية بقصر عثماني قديم، بوابة التل نحو الهضاب العليا.",
+    "lat": 35.888,
+    "lon": 2.755,
+    "wikidata_id": null,
+    "unesco": false
+  },
+  {
+    "id": "jijel_corniche",
+    "name_fr": "Corniche Jijélienne",
+    "name_ar": "كورنيش جيجل",
+    "aliases": [
+      "Corniche Jijel"
+    ],
+    "wilaya_code": "18",
+    "type": "plage",
+    "period": "contemporain",
+    "description_fr": "Route côtière spectaculaire entre Jijel et Béjaïa, bordée de plages, grottes marines et falaises vertigineuses.",
+    "description_ar": "طريق ساحلي مذهل بين جيجل وبجاية، محاط بشواطئ وكهوف بحرية ومنحدرات شاهقة.",
+    "lat": 36.795,
+    "lon": 5.78,
+    "wikidata_id": null,
+    "unesco": false
+  },
+  {
+    "id": "sidi_fredj",
+    "name_fr": "Sidi Fredj",
+    "name_ar": "سيدي فرج",
+    "aliases": [
+      "Sidi Ferruch"
+    ],
+    "wilaya_code": "16",
+    "type": "plage",
+    "period": "contemporain",
+    "description_fr": "Station balnéaire à l'ouest d'Alger, site historique du débarquement français de 1830. Port de plaisance et complexe touristique.",
+    "description_ar": "منتجع ساحلي غرب الجزائر العاصمة، موقع تاريخي لإنزال الفرنسيين سنة 1830. ميناء ترفيهي ومجمع سياحي.",
+    "lat": 36.774,
+    "lon": 2.856,
+    "wikidata_id": "Q1650116",
+    "unesco": false
+  },
+  {
+    "id": "ghardaia_pentapole",
+    "name_fr": "Pentapole du M'Zab",
+    "name_ar": "خماسية مزاب",
+    "aliases": [
+      "Beni Isguen",
+      "بني يزقن",
+      "El Atteuf",
+      "العطف"
+    ],
+    "wilaya_code": "47",
+    "type": "ville_historique",
+    "period": "medieval",
+    "description_fr": "Les cinq villes fortifiées du M'Zab : Ghardaïa, Beni Isguen, El Atteuf, Mélika et Bounoura. Architecture ibadite unique.",
+    "description_ar": "المدن الخمس المحصنة لمزاب: غرداية، بني يزقن، العطف، مليكة وبنورة. عمارة إباضية فريدة.",
+    "lat": 32.494,
+    "lon": 3.67,
+    "wikidata_id": "Q724484",
+    "unesco": true
+  },
+  {
+    "id": "tombeau_madghacen",
+    "name_fr": "Tombeau de Madghacen",
+    "name_ar": "ضريح مادغاسن",
+    "aliases": [
+      "Madghacen",
+      "Medracen",
+      "مادغاسن",
+      "المدراسن"
+    ],
+    "wilaya_code": "05",
+    "type": "monument",
+    "period": "numide",
+    "description_fr": "Tombeau royal numide circulaire (IIIe siècle av. J.-C.), l'un des plus anciens monuments d'Afrique du Nord. Diamètre de 59 m.",
+    "description_ar": "ضريح ملكي نوميدي دائري (القرن 3 ق.م)، من أقدم المعالم في شمال إفريقيا. قطره 59 م.",
+    "lat": 35.559,
+    "lon": 6.028,
+    "wikidata_id": "Q1538575",
+    "unesco": false
+  },
+  {
+    "id": "tombeau_medracen",
+    "name_fr": "Tombeau Royal de Maurétanie",
+    "name_ar": "الضريح الملكي الموريتاني",
+    "aliases": [
+      "Tombeau de la Chrétienne",
+      "قبر الرومية"
+    ],
+    "wilaya_code": "42",
+    "type": "monument",
+    "period": "numide",
+    "description_fr": "Mausolée royal des rois de Maurétanie (Ier siècle av. J.-C.) près de Tipaza. Monument circulaire de 60 m de diamètre.",
+    "description_ar": "ضريح ملكي لملوك موريطانيا (القرن 1 ق.م) قرب تيبازة. معلم دائري بقطر 60 م.",
+    "lat": 36.602,
+    "lon": 2.337,
+    "wikidata_id": "Q3301866",
+    "unesco": false
+  },
+  {
+    "id": "biskra",
+    "name_fr": "Biskra",
+    "name_ar": "بسكرة",
+    "aliases": [
+      "Porte du Sahara",
+      "بوابة الصحراء"
+    ],
+    "wilaya_code": "07",
+    "type": "oasis",
+    "period": "medieval",
+    "description_fr": "La porte du Sahara, oasis de palmiers-dattiers aux portes du désert. Connu pour ses sources thermales et son jardin Landon.",
+    "description_ar": "بوابة الصحراء، واحة نخيل على أبواب الصحراء. تشتهر بينابيعها الحرارية وحديقة لاندون.",
+    "lat": 34.848,
+    "lon": 5.727,
+    "wikidata_id": "Q312759",
+    "unesco": false
+  },
+  {
+    "id": "sedrata",
+    "name_fr": "Sedrata",
+    "name_ar": "سدراتة",
+    "aliases": [],
+    "wilaya_code": "30",
+    "type": "site_archeologique",
+    "period": "medieval",
+    "description_fr": "Cité médiévale ibadite ensevelie sous le sable près d'Ouargla. Vestiges de stuc sculpté exceptionnels.",
+    "description_ar": "مدينة إباضية من القرون الوسطى مدفونة تحت الرمال قرب ورقلة. بقايا جصية منحوتة استثنائية.",
+    "lat": 31.98,
+    "lon": 5.41,
+    "wikidata_id": "Q1649881",
+    "unesco": false
+  },
+  {
+    "id": "chrea",
+    "name_fr": "Parc National de Chréa",
+    "name_ar": "الحظيرة الوطنية للشريعة",
+    "aliases": [
+      "Chréa",
+      "الشريعة"
+    ],
+    "wilaya_code": "09",
+    "type": "parc_naturel",
+    "period": "contemporain",
+    "description_fr": "Station de montagne à 1 500 m d'altitude au sud de Blida, avec forêts de cèdres et ancienne station de ski.",
+    "description_ar": "محطة جبلية على ارتفاع 1500 م جنوب البليدة، بغابات أرز ومحطة تزلج قديمة.",
+    "lat": 36.428,
+    "lon": 2.876,
+    "wikidata_id": "Q2671600",
+    "unesco": false
+  },
+  {
+    "id": "skikda_plage",
+    "name_fr": "Plages de Skikda",
+    "name_ar": "شواطئ سكيكدة",
+    "aliases": [
+      "Stora",
+      "ستورة"
+    ],
+    "wilaya_code": "21",
+    "type": "plage",
+    "period": "contemporain",
+    "description_fr": "Côte méditerranéenne aux plages de sable fin : Stora, Grandes Plages, Ben M'Hidi. Vestiges de Rusicade.",
+    "description_ar": "ساحل متوسطي بشواطئ رملية ناعمة: ستورة، الشواطئ الكبرى، بن مهيدي. بقايا روسيكادا.",
+    "lat": 36.876,
+    "lon": 6.909,
+    "wikidata_id": null,
+    "unesco": false
+  },
+  {
+    "id": "lambese",
+    "name_fr": "Lambèse",
+    "name_ar": "لمباز",
+    "aliases": [
+      "Lambaesis",
+      "Tazoult"
+    ],
+    "wilaya_code": "05",
+    "type": "site_archeologique",
+    "period": "romain",
+    "description_fr": "Camp de la IIIe légion Auguste, principale garnison romaine d'Afrique. Prétoire, thermes et arc de triomphe.",
+    "description_ar": "معسكر الفيلق الثالث أوغسطس، الحامية الرومانية الرئيسية في إفريقيا. بريتوريوم وحمامات وقوس نصر.",
+    "lat": 35.49,
+    "lon": 6.263,
+    "wikidata_id": "Q1309744",
+    "unesco": false
+  },
+  {
+    "id": "bardo_alger",
+    "name_fr": "Musée du Bardo",
+    "name_ar": "متحف باردو الجزائر",
+    "aliases": [
+      "Bardo"
+    ],
+    "wilaya_code": "16",
+    "type": "musee",
+    "period": "ottoman",
+    "description_fr": "Musée de préhistoire et d'ethnographie installé dans un palais ottoman. Collections de l'ère préhistorique saharienne.",
+    "description_ar": "متحف ما قبل التاريخ والإثنوغرافيا في قصر عثماني. مجموعات من العصر ما قبل التاريخ الصحراوي.",
+    "lat": 36.767,
+    "lon": 3.05,
+    "wikidata_id": "Q3330730",
+    "unesco": false
+  },
+  {
+    "id": "setif_djemila_museum",
+    "name_fr": "Musée de Sétif",
+    "name_ar": "متحف سطيف",
+    "aliases": [
+      "Musée archéologique Sétif"
+    ],
+    "wilaya_code": "19",
+    "type": "musee",
+    "period": "contemporain",
+    "description_fr": "Musée archéologique abritant les célèbres mosaïques de Djemila et des collections romaines exceptionnelles.",
+    "description_ar": "متحف أثري يأوي فسيفساء جميلة الشهيرة ومجموعات رومانية استثنائية.",
+    "lat": 36.191,
+    "lon": 5.413,
+    "wikidata_id": "Q106834544",
+    "unesco": false
+  },
+  {
+    "id": "kalaa_kenadsa",
+    "name_fr": "Ksar de Kenadsa",
+    "name_ar": "قصر القنادسة",
+    "aliases": [
+      "Kenadsa",
+      "القنادسة"
+    ],
+    "wilaya_code": "08",
+    "type": "ville_historique",
+    "period": "medieval",
+    "description_fr": "Ancien ksar et centre soufi de la confrérie Ziania, avec sa zaouïa et ses mines de charbon historiques.",
+    "description_ar": "قصر قديم ومركز صوفي للطريقة الزيانية، بزاويته ومناجم الفحم التاريخية.",
+    "lat": 31.564,
+    "lon": -2.415,
+    "wikidata_id": "Q134562097",
+    "unesco": false
+  },
+  {
+    "id": "tiddis",
+    "name_fr": "Tiddis",
+    "name_ar": "تيديس",
+    "aliases": [
+      "Castellum Tidditanorum"
+    ],
+    "wilaya_code": "25",
+    "type": "site_archeologique",
+    "period": "romain",
+    "description_fr": "Petite ville romaine accrochée aux flancs d'une montagne près de Constantine. Thermes, citernes et inscriptions.",
+    "description_ar": "مدينة رومانية صغيرة معلقة على سفح جبل قرب قسنطينة. حمامات وصهاريج ونقوش.",
+    "lat": 36.445,
+    "lon": 6.492,
+    "wikidata_id": "Q1396850",
+    "unesco": false
+  },
+  {
+    "id": "kouba_mosque",
+    "name_fr": "Mosquée Émir Abdelkader de Constantine",
+    "name_ar": "مسجد الأمير عبد القادر بقسنطينة",
+    "aliases": [
+      "Mosquée Abdelkader"
+    ],
+    "wilaya_code": "25",
+    "type": "mosquee",
+    "period": "contemporain",
+    "description_fr": "L'une des plus grandes mosquées du monde, inaugurée en 1994. Minarets de 107 m et coupole de 64 m de diamètre.",
+    "description_ar": "من أكبر المساجد في العالم، افتتح سنة 1994. منارتان بارتفاع 107 م وقبة بقطر 64 م.",
+    "lat": 36.342,
+    "lon": 6.628,
+    "wikidata_id": "Q3846204",
+    "unesco": false
+  },
+  {
+    "id": "djamaa_el_djazair",
+    "name_fr": "Djamaa El Djazaïr",
+    "name_ar": "جامع الجزائر",
+    "aliases": [
+      "Grande Mosquée d'Alger"
+    ],
+    "wilaya_code": "16",
+    "type": "mosquee",
+    "period": "contemporain",
+    "description_fr": "La plus grande mosquée d'Afrique, inaugurée en 2019. Minaret de 265 m, la plus haute structure d'Afrique.",
+    "description_ar": "أكبر مسجد في إفريقيا، افتتح سنة 2019. منارة بارتفاع 265 م، أعلى بناية في إفريقيا.",
+    "lat": 36.765,
+    "lon": 3.101,
+    "wikidata_id": "Q23012984",
+    "unesco": false
+  }
+]

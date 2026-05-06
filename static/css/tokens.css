@@ -1,0 +1,30 @@
+/* Design tokens — summer Mediterranean / tourism */
+
+:root {
+  --bg-page: #f6f2eb;
+  --bg-elevated: rgba(255, 255, 255, 0.72);
+  --surface: #ffffff;
+  --surface-muted: #faf7f2;
+  --text: #1a2f3d;
+  --text-muted: #5c6f7d;
+  --ink: #0f1f2a;
+  --primary: #c45c3e;
+  --primary-hover: #a84d33;
+  --primary-soft: rgba(196, 92, 62, 0.12);
+  --sea: #2a8f9d;
+  --sea-soft: rgba(42, 143, 157, 0.14);
+  --sand: #e8dfd2;
+  --border: rgba(26, 47, 61, 0.12);
+  --border-strong: rgba(26, 47, 61, 0.2);
+  --green: #2d8a5c;
+  --red: #c73e3e;
+  --yellow: #d4a017;
+  --purple: #7b5bb8;
+  --radius: 14px;
+  --radius-sm: 10px;
+  --shadow: 0 4px 24px rgba(15, 31, 42, 0.08);
+  --shadow-lg: 0 12px 40px rgba(15, 31, 42, 0.1);
+  --font-display: "Fraunces", Georgia, "Times New Roman", serif;
+  --font-body: "Source Sans 3", "Noto Sans Arabic", "Segoe UI", system-ui, sans-serif;
+  --focus-ring: 0 0 0 3px rgba(42, 143, 157, 0.45);
+}

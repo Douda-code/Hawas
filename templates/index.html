@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Hawas — Patrimoine touristique algérien</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400&family=Noto+Sans+Arabic:wght@400;600&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="/static/css/style.css" />
+  <link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+    crossorigin=""
+  />
+  <link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css"
+  />
+  <link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css"
+  />
+</head>
+<body>
+  <div class="app-shell" id="app-shell">
+    <aside class="app-sidebar" id="app-sidebar" aria-label="Navigation">
+      <div class="sidebar-header">
+        <span class="sidebar-brand sidebar-brand-full">Hawas</span>
+        <button
+          type="button"
+          class="sidebar-collapse-toggle"
+          id="sidebar-collapse-toggle"
+          aria-expanded="true"
+          aria-label="Réduire le menu"
+          title="Réduire le menu"
+        >
+          <span class="sidebar-toggle-icon" aria-hidden="true">◀</span>
+        </button>
+      </div>
+      <nav class="sidebar-nav" id="tabs" aria-label="Navigation principale">
+        <button type="button" class="tab sidebar-tab active" data-tab="analyze" aria-current="page">
+          <span class="sidebar-tab-icon" aria-hidden="true">✎</span>
+          <span class="sidebar-tab-text">Analyser un texte</span>
+        </button>
+        <button type="button" class="tab sidebar-tab" data-tab="explore" aria-current="false">
+          <span class="sidebar-tab-icon" aria-hidden="true">◎</span>
+          <span class="sidebar-tab-text">Découvrir</span>
+        </button>
+        <button type="button" class="tab sidebar-tab" data-tab="map" aria-current="false">
+          <span class="sidebar-tab-icon" aria-hidden="true">🗺</span>
+          <span class="sidebar-tab-text">Carte</span>
+        </button>
+        <button type="button" class="tab sidebar-tab" data-tab="ner-model" aria-current="false">
+          <span class="sidebar-tab-icon" aria-hidden="true">◆</span>
+          <span class="sidebar-tab-text">NeR Model</span>
+        </button>
+        <button type="button" class="tab sidebar-tab" data-tab="knowledge" aria-current="false">
+          <span class="sidebar-tab-icon" aria-hidden="true">📂</span>
+          <span class="sidebar-tab-text">Mes enregistrements</span>
+        </button>
+      </nav>
+    </aside>
+
+    <div class="app-main">
+      <button
+        type="button"
+        class="sidebar-mobile-open-btn sidebar-mobile-open-btn--fab"
+        id="sidebar-mobile-open"
+        aria-label="Ouvrir le menu"
+        aria-expanded="false"
+        aria-controls="app-sidebar"
+      >
+        <span aria-hidden="true">☰</span>
+      </button>
+
+      <!-- TAB: Découvrir -->
+      <main id="tab-explore" class="tab-content">
+        <div class="explore-header">
+          <h2>Catalogue du patrimoine</h2>
+          <p class="muted" style="margin-bottom: 0.75rem; font-size: 0.95rem">
+            Filtrez par wilaya, type, époque ou UNESCO, ou recherchez par mot-clé.
+          </p>
+          <div class="filter-toolbar">
+            <span class="filter-toolbar-label">Filtres</span>
+            <div class="filters">
+              <select id="filter-wilaya" aria-label="Wilaya"><option value="">Toutes les wilayas</option></select>
+              <select id="filter-type" aria-label="Type de site"><option value="">Tous les types</option></select>
+              <select id="filter-period" aria-label="Époque"><option value="">Toutes les époques</option></select>
+              <label class="checkbox-label">
+                <input type="checkbox" id="filter-unesco" /> UNESCO uniquement
+              </label>
+              <input type="search" id="filter-q" placeholder="Rechercher…" aria-label="Recherche" />
+            </div>
+          </div>
+          <div class="discover-actions row" style="margin-top: 0.75rem; flex-wrap: wrap; gap: 0.5rem">
+            <button type="button" id="btn-catalog-random" class="btn-ghost">Sites au hasard</button>
+            <button type="button" id="btn-catalog-recommend" class="btn-ghost">Recommandés (UNESCO / non visités)</button>
+            <button type="button" id="btn-catalog-reset" class="btn-ghost">Liste filtrée</button>
+          </div>
+        </div>
+        <div class="catalog-meta-row">
+          <span id="catalog-count" class="catalog-count" aria-live="polite"></span>
+        </div>
+        <div id="catalog-grid" class="catalog-grid"></div>
+      </main>
+
+      <!-- TAB: Carte -->
+      <!-- TAB: NeR Model — test & analyse du modèle (sans carte) -->
+      <main id="tab-ner-model" class="tab-content tab-content-ner-model">
+        <div class="ner-model-page">
+          <header class="ner-model-header">
+            <h2>NeR Model</h2>
+            <p class="muted ner-model-lead">
+              Espace dédié au test du pipeline NER et à la lecture des forces, limites et indicateurs de confiance — sans carte.
+            </p>
+          </header>
+
+          <section class="panel model-profile-section" aria-labelledby="ner-profile-heading">
+            <h3 id="ner-profile-heading">Analyse du modèle</h3>
+            <div id="ner-model-profile" class="model-profile-host"></div>
+          </section>
+
+          <section class="panel ner-lab-section" aria-labelledby="ner-lab-heading">
+            <h3 id="ner-lab-heading">Tester sur un texte</h3>
+            <p class="muted small" style="margin-bottom: 0.75rem">
+              Les diagnostics détaillent le pipeline et la confiance lorsque vous lancez une analyse sur le texte.
+            </p>
+            <textarea
+              id="ner-lab-input-text"
+              class="ner-lab-textarea"
+              rows="8"
+              dir="auto"
+              placeholder="Collez un texte à analyser (FR, AR, darija)…"
+            ></textarea>
+            <div class="row">
+              <button type="button" id="ner-lab-btn-analyze" class="btn-primary">Lancer le test</button>
+              <label class="file-label">
+                Fichier (.txt / .pdf)
+                <input type="file" id="ner-lab-file-upload" accept=".txt,.pdf,text/plain,application/pdf" hidden />
+              </label>
+              <span id="ner-lab-status-msg" class="status-msg"></span>
+            </div>
+
+            <div id="ner-lab-diagnostics" class="ner-lab-diagnostics hidden" aria-live="polite"></div>
+
+            <div id="ner-lab-result-section" class="result-section hidden">
+              <h4>Résultat</h4>
+              <p id="ner-lab-ensemble-note" class="ensemble-note hidden muted small" aria-live="polite"></p>
+              <div id="ner-lab-annotated-text" class="annotated-text" dir="auto"></div>
+
+              <div class="entity-table-wrap">
+                <table id="ner-lab-entity-table" class="entity-table">
+                  <thead>
+                    <tr>
+                      <th>Entité</th>
+                      <th>Label</th>
+                      <th>Normalisé</th>
+                      <th>Wikidata</th>
+                    </tr>
+                  </thead>
+                  <tbody></tbody>
+                </table>
+              </div>
+
+              <div class="sentiment-box" id="ner-lab-sentiment-box"></div>
+
+              <div class="row">
+                <button type="button" id="ner-lab-btn-json-toggle" class="btn-ghost">Voir JSON brut</button>
+                <button type="button" id="ner-lab-btn-export-entities-csv" class="btn-ghost">Télécharger CSV (entités)</button>
+              </div>
+              <pre id="ner-lab-output-json" class="json-out hidden"></pre>
+            </div>
+
+            <div id="ner-lab-extraction-info" class="extraction-info hidden">
+              <h4>Informations extraites</h4>
+              <div id="ner-lab-info-cards" class="info-cards"></div>
+            </div>
+          </section>
+        </div>
+      </main>
+
+      <main id="tab-map" class="tab-content">
+        <div class="map-controls">
+          <select id="map-filter-wilaya" aria-label="Wilaya sur la carte"><option value="">Toutes les wilayas</option></select>
+          <select id="map-filter-type" aria-label="Type sur la carte"><option value="">Tous les types</option></select>
+          <select id="map-filter-period" aria-label="Époque sur la carte"><option value="">Toutes les époques</option></select>
+          <label class="checkbox-label">
+            <input type="checkbox" id="map-filter-unesco" /> UNESCO
+          </label>
+        </div>
+        <div id="full-map" class="full-map" role="application" aria-label="Carte des sites"></div>
+      </main>
+
+      <!-- TAB: Analyser — carte plein écran, panneau texte en surcouche -->
+      <main id="tab-analyze" class="tab-content tab-content-analyze active">
+        <div class="layout-2col layout-analyze">
+          <section class="panel analyze-input-panel">
+            <h2>Analyser un texte</h2>
+            <textarea id="input-text" rows="6" dir="auto"
+              placeholder="Collez un article, post, commentaire sur un site touristique algérien…&#10;&#10;Exemple : زرت تيمقاد قرب باتنة كانت تجربة رائعة. المدينة الأثرية الرومانية فيها مسرح و قوس نصر و فسيفساء جميلة. المكان يستاهل الزيارة."></textarea>
+            <div class="row">
+              <button type="button" id="btn-analyze" class="btn-primary">Lancer l'analyse</button>
+              <label class="file-label">
+                Fichier (.txt / .pdf)
+                <input type="file" id="file-upload" accept=".txt,.pdf,text/plain,application/pdf" hidden />
+              </label>
+              <span id="status-msg" class="status-msg"></span>
+            </div>
+
+            <div id="result-section" class="result-section hidden">
+              <h3>Entités extraites</h3>
+              <p id="ensemble-selection-note" class="ensemble-note hidden muted small" aria-live="polite"></p>
+              <div id="annotated-text" class="annotated-text" dir="auto"></div>
+
+              <div class="entity-table-wrap">
+                <table id="entity-table" class="entity-table">
+                  <thead>
+                    <tr>
+                      <th>Entité</th>
+                      <th>Label</th>
+                      <th>Normalisé</th>
+                      <th>Wikidata</th>
+                    </tr>
+                  </thead>
+                  <tbody></tbody>
+                </table>
+              </div>
+
+              <div class="sentiment-box" id="sentiment-box"></div>
+
+              <div class="row">
+                <button type="button" id="btn-save" class="btn-secondary">Enregistrer dans la base</button>
+                <button type="button" id="btn-json-toggle" class="btn-ghost">Voir JSON brut</button>
+                <button type="button" id="btn-export-entities-csv" class="btn-ghost">Télécharger CSV (entités)</button>
+              </div>
+              <pre id="output-json" class="json-out hidden"></pre>
+            </div>
+
+            <div id="extraction-info" class="extraction-info hidden">
+              <h3>Informations extraites</h3>
+              <div id="info-cards" class="info-cards"></div>
+            </div>
+          </section>
+
+          <section class="panel analyze-map-panel" aria-label="Carte">
+            <h2 class="analyze-map-heading">Aperçu carte</h2>
+            <div id="mini-map" class="mini-map" aria-label="Aperçu des sites sur la carte"></div>
+          </section>
+        </div>
+      </main>
+
+      <!-- TAB: Mes enregistrements -->
+      <main id="tab-knowledge" class="tab-content">
+        <div class="layout-2col">
+          <section class="panel">
+            <h2>Sites enregistrés</h2>
+            <p class="muted" style="font-size: 0.9rem; margin-bottom: 0.75rem">Résultats d’analyses que vous avez sauvegardés.</p>
+            <div class="filters">
+              <input type="search" id="kb-q" placeholder="Mot-clé" aria-label="Recherche enregistrements" />
+              <input type="text" id="kb-wilaya" placeholder="Wilaya" aria-label="Wilaya" />
+              <select id="kb-type" aria-label="Type"><option value="">Type</option></select>
+              <button type="button" id="btn-kb-search" class="btn-primary">Filtrer</button>
+              <button type="button" id="btn-kb-refresh" class="btn-ghost">Tout</button>
+              <a href="/api/export/user-sites.csv" class="btn-ghost" download="hawas_user_sites.csv" id="btn-kb-export-csv">Exporter CSV</a>
+            </div>
+            <ul id="site-list" class="site-list"></ul>
+          </section>
+          <section class="panel">
+            <h2>Statistiques</h2>
+            <div id="stats-cards" class="stats-cards"></div>
+          </section>
+        </div>
+      </main>
+
+      {% include "partials/footer.html" %}
+    </div>
+  </div>
+
+  <div class="sidebar-backdrop" id="sidebar-backdrop" hidden aria-hidden="true"></div>
+
+  <div
+    id="site-detail-modal"
+    class="site-detail-modal"
+    hidden
+    aria-hidden="true"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="site-detail-title"
+  >
+    <div class="site-detail-backdrop" aria-hidden="true"></div>
+    <div class="site-detail-dialog">
+      <button type="button" id="site-detail-close" class="site-detail-close" aria-label="Fermer">×</button>
+      <div id="site-detail-body" class="site-detail-body"></div>
+    </div>
+  </div>
+
+  <script
+    src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+    integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+    crossorigin=""
+  ></script>
+  <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
+  <script type="module" src="/static/js/main.js?v={{ static_v }}"></script>
+</body>
+</html>

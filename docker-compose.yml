@@ -1,0 +1,14 @@
+services:
+  hawas:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      - HAWAS_HOST=0.0.0.0
+      - HAWAS_PORT=8000
+      - HAWAS_LOG_LEVEL=info
+      - HAWAS_WORKERS=1
+    volumes:
+      - ./models:/app/models
+      - ./data:/app/data
+    restart: unless-stopped

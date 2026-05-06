@@ -1,0 +1,551 @@
+/* App shell: collapsible sidebar + main column */
+
+.app-shell {
+  display: flex;
+  flex-direction: row;
+  align-items: stretch;
+  min-height: 100vh;
+  width: 100%;
+  --sidebar-width: 248px;
+  --sidebar-width-collapsed: 76px;
+  /* Shared top strip: sidebar header + main header borders align */
+  --header-bar-pad-y: 0.75rem;
+  --header-bar-content-min: 2.5rem; /* collapse control height */
+}
+
+/* ── Backdrop (mobile drawer) ─────────────────────────────── */
+
+.sidebar-backdrop {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 1150;
+  background: rgba(15, 31, 42, 0.35);
+  border: none;
+  padding: 0;
+  cursor: pointer;
+}
+
+.sidebar-backdrop:not([hidden]) {
+  display: block;
+}
+
+@media (min-width: 769px) {
+  .sidebar-backdrop {
+    display: none !important;
+  }
+}
+
+/* ── Sidebar ─────────────────────────────────────────────── */
+
+.app-sidebar {
+  flex-shrink: 0;
+  align-self: stretch;
+  width: var(--sidebar-width);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding: 0 0.65rem 0.75rem;
+  background: var(--bg-elevated);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-right: 1px solid var(--border);
+  box-shadow: var(--shadow);
+  transition: width 0.28s ease, transform 0.28s ease;
+  z-index: 1200;
+}
+
+.app-shell.sidebar-collapsed .app-sidebar {
+  width: var(--sidebar-width-collapsed);
+}
+
+.sidebar-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.35rem;
+  padding: var(--header-bar-pad-y) 0.25rem;
+  min-height: calc(2 * var(--header-bar-pad-y) + 1px + var(--header-bar-content-min));
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 0.25rem;
+}
+
+.sidebar-brand {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.15rem;
+  color: var(--primary);
+  white-space: nowrap;
+  overflow: hidden;
+  flex: 1;
+  min-width: 0;
+}
+
+.app-shell.sidebar-collapsed .sidebar-brand-full {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.app-shell.sidebar-collapsed .sidebar-header {
+  justify-content: center;
+  border-bottom-color: transparent;
+}
+
+.sidebar-collapse-toggle {
+  flex-shrink: 0;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text-muted);
+  cursor: pointer;
+  font-size: 0.75rem;
+  transition: background 0.2s, color 0.2s, border-color 0.2s;
+}
+
+.sidebar-collapse-toggle:hover {
+  color: var(--primary);
+  border-color: var(--border-strong);
+  background: var(--surface-muted);
+}
+
+.sidebar-toggle-icon {
+  display: block;
+  transition: transform 0.28s ease;
+}
+
+.app-shell.sidebar-collapsed .sidebar-toggle-icon {
+  transform: rotate(180deg);
+}
+
+.sidebar-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  flex: 1;
+}
+
+/* Vertical nav tabs (reuse .tab) */
+.sidebar-tab {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  width: 100%;
+  text-align: left;
+  padding: 0.65rem 0.75rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  font-weight: 600;
+  font-family: var(--font-body);
+  cursor: pointer;
+  transition: color 0.2s, background 0.2s, border-color 0.2s;
+}
+
+.sidebar-tab:hover {
+  color: var(--text);
+  background: var(--primary-soft);
+}
+
+.sidebar-tab.active {
+  color: var(--primary);
+  background: var(--surface);
+  border-color: var(--border-strong);
+  box-shadow: var(--shadow);
+}
+
+.sidebar-tab-icon {
+  flex-shrink: 0;
+  width: 1.5rem;
+  text-align: center;
+  font-size: 1.15rem;
+  line-height: 1;
+}
+
+.sidebar-tab-text {
+  min-width: 0;
+  line-height: 1.3;
+}
+
+.app-shell.sidebar-collapsed .sidebar-tab {
+  justify-content: center;
+  padding: 0.65rem 0.5rem;
+}
+
+.app-shell.sidebar-collapsed .sidebar-tab-text {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* ── Main column ─────────────────────────────────────────── */
+
+.app-main {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  /* Main rhythm: tabs + footer share the same left edge */
+  --main-pad-inline: clamp(1rem, 2.5vw, 1.5rem);
+  padding-inline: var(--main-pad-inline);
+}
+
+.sidebar-mobile-open-btn {
+  display: none;
+  flex-shrink: 0;
+  width: 44px;
+  height: 44px;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-strong);
+  background: var(--surface);
+  color: var(--ink);
+  font-size: 1.25rem;
+  cursor: pointer;
+  transition: background 0.2s, border-color 0.2s;
+}
+
+.sidebar-mobile-open-btn:hover {
+  background: var(--surface-muted);
+}
+
+/* Horizontal tabs removed from header — sidebar only */
+.tabs {
+  display: none;
+}
+
+.tab-content {
+  display: none;
+  padding: 1.25rem 0 2rem;
+  max-width: 1400px;
+  margin-left: 0;
+  margin-right: auto;
+  width: 100%;
+  flex: 1;
+  box-sizing: border-box;
+}
+
+.tab-content.active {
+  display: block;
+}
+
+/* Analyze tab: full main column map; text/tools in a floating panel (not under a top bar) */
+.tab-content.tab-content-analyze {
+  padding: 0;
+  max-width: none;
+}
+
+.tab-content.tab-content-analyze.active {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-height: 0;
+  margin-inline: calc(-1 * var(--main-pad-inline));
+  width: calc(100% + 2 * var(--main-pad-inline));
+  align-self: stretch;
+}
+
+.tab-content-analyze .layout-analyze {
+  display: block;
+  flex: 1;
+  min-height: 0;
+  position: relative;
+}
+
+.tab-content-analyze .analyze-map-panel {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  margin: 0;
+  padding: 0;
+  border-radius: 0;
+  border: none;
+  box-shadow: none;
+  background: var(--surface-muted);
+}
+
+.tab-content-analyze .analyze-map-panel .mini-map {
+  position: absolute;
+  inset: 0;
+  height: auto !important;
+  min-height: 0;
+  margin: 0;
+  border-radius: 0;
+  border: none;
+  box-shadow: none;
+}
+
+.analyze-map-heading {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.tab-content-analyze .analyze-input-panel {
+  position: absolute;
+  z-index: 2;
+  left: var(--main-pad-inline);
+  right: var(--main-pad-inline);
+  bottom: 0.75rem;
+  max-width: min(36rem, calc(100% - 2 * var(--main-pad-inline)));
+  max-height: min(72vh, calc(100% - 1.5rem));
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+  box-shadow: var(--shadow-lg);
+}
+
+@media (min-width: 900px) {
+  .tab-content-analyze .analyze-input-panel {
+    left: var(--main-pad-inline);
+    right: auto;
+    top: auto;
+    bottom: 1rem;
+    max-width: min(34rem, 46vw);
+    max-height: min(78vh, calc(100% - 2rem));
+  }
+}
+
+.hero {
+  max-width: 1400px;
+  margin-left: 0;
+  margin-right: auto;
+  padding: 1.75rem 0 1.25rem;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.hero-inner {
+  background: var(--bg-elevated);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.5rem 1.75rem;
+  box-shadow: var(--shadow);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.25rem;
+}
+
+.hero-copy {
+  flex: 1;
+  min-width: min(100%, 280px);
+}
+
+.hero-title {
+  font-size: clamp(1.35rem, 2.5vw, 1.85rem);
+  margin-bottom: 0.35rem;
+  line-height: 1.25;
+}
+
+.hero-lede {
+  font-size: 1rem;
+  color: var(--text-muted);
+  max-width: 36rem;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.layout-2col {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.25rem;
+}
+
+@media (max-width: 960px) {
+  .layout-2col {
+    grid-template-columns: 1fr;
+  }
+}
+
+.panel {
+  background: var(--bg-elevated);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.35rem;
+  box-shadow: var(--shadow);
+}
+
+.panel h2 {
+  font-size: 1.15rem;
+  margin-bottom: 0.65rem;
+}
+
+.panel h3 {
+  font-size: 0.95rem;
+  color: var(--text-muted);
+  margin: 1rem 0 0.5rem;
+}
+
+.site-footer {
+  margin-top: auto;
+  padding: 1rem 0 1.5rem;
+  max-width: 1400px;
+  margin-left: 0;
+  margin-right: auto;
+  width: 100%;
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  border-top: 1px solid var(--border);
+  box-sizing: border-box;
+}
+
+.site-footer a {
+  font-weight: 600;
+}
+
+.footer-inner {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.25rem;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* ── Mobile: sidebar as drawer ───────────────────────────── */
+
+@media (max-width: 768px) {
+  .app-shell {
+    --header-bar-content-min: 2.75rem; /* 44px menu control */
+  }
+
+  .sidebar-mobile-open-btn {
+    display: flex;
+  }
+
+  .sidebar-mobile-open-btn--fab {
+    position: fixed;
+    top: 0.65rem;
+    left: 0.65rem;
+    z-index: 1180;
+    box-shadow: var(--shadow-lg);
+  }
+
+  .app-shell.sidebar-collapsed .app-sidebar {
+    width: min(288px, 88vw);
+  }
+
+  .app-sidebar {
+    position: fixed;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    width: min(288px, 88vw);
+    transform: translateX(-100%);
+    box-shadow: var(--shadow-lg);
+  }
+
+  .app-shell.sidebar-drawer-open .app-sidebar {
+    transform: translateX(0);
+  }
+
+  .app-shell.sidebar-collapsed:not(.sidebar-drawer-open) .app-sidebar {
+    transform: translateX(-100%);
+  }
+
+  /* Expanded labels in mobile drawer */
+  .app-shell .sidebar-tab-text {
+    position: static !important;
+    width: auto !important;
+    height: auto !important;
+    margin: 0 !important;
+    clip: auto !important;
+    overflow: visible !important;
+  }
+
+  .app-shell .sidebar-tab {
+    justify-content: flex-start;
+  }
+
+  .app-shell .sidebar-brand-full {
+    position: static !important;
+    width: auto !important;
+    height: auto !important;
+    clip: auto !important;
+    overflow: visible !important;
+    margin: 0 !important;
+  }
+
+  .app-shell .sidebar-header {
+    justify-content: space-between;
+    border-bottom-color: var(--border);
+  }
+
+  /* Analyze tab: keep more map visible; compact floating panel */
+  .tab-content-analyze .analyze-input-panel {
+    left: 0.45rem;
+    right: 0.45rem;
+    bottom: 0.45rem;
+    max-width: none;
+    max-height: min(52vh, calc(100vh - 5.25rem));
+    padding: 0.75rem 0.85rem;
+  }
+
+  .tab-content-analyze .analyze-input-panel.panel h2 {
+    font-size: 1.02rem;
+    margin-bottom: 0.4rem;
+  }
+
+  .tab-content-analyze #input-text {
+    min-height: 4.75rem;
+    max-height: min(28vh, 10rem);
+    padding: 0.6rem 0.7rem;
+    font-size: 0.9rem;
+  }
+
+  .tab-content-analyze .analyze-input-panel .row {
+    margin: 0.55rem 0;
+    gap: 0.45rem;
+  }
+}
+
+@media (min-width: 769px) {
+  .app-sidebar {
+    position: relative;
+    transform: none !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .app-sidebar,
+  .sidebar-toggle-icon {
+    transition: none !important;
+  }
+}

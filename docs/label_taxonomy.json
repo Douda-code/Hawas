@@ -1,0 +1,41 @@
+{
+  "version": "1.0",
+  "description": "Taxonomie fine pour NER tourisme (Hawas) — alignement ELNER-DZ en champ coarse_label",
+  "ner_labels_bio": [
+    "O",
+    "B-SITE", "I-SITE",
+    "B-WILAYA", "I-WILAYA",
+    "B-PLACE", "I-PLACE",
+    "B-TYPE", "I-TYPE",
+    "B-PERIOD", "I-PERIOD",
+    "B-ATTR", "I-ATTR",
+    "B-SENTIMENT", "I-SENTIMENT"
+  ],
+  "ner_labels_span": [
+    "SITE",
+    "WILAYA",
+    "PLACE",
+    "TYPE",
+    "PERIOD",
+    "ATTR",
+    "SENTIMENT"
+  ],
+  "optional_elner_style": [
+    "PER",
+    "ORG",
+    "DATE",
+    "EVENT",
+    "MISC"
+  ],
+  "sentiment_labels": [
+    "positif",
+    "négatif",
+    "neutre",
+    "mixte",
+    "inconnu"
+  ],
+  "export_json_fields": {
+    "entity_span": ["start", "end", "word", "label", "normalized", "wikidata_id"],
+    "document": ["text", "entities", "sentiment"]
+  }
+}
